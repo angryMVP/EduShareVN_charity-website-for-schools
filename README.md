@@ -1,18 +1,18 @@
 # EduShare Vietnam
 
-Nền tảng quản lý tài nguyên giáo dục, kết nối nhà tài trợ, trường học, tình nguyện viên và quản trị viên để quyên góp, lưu kho và phân phối sách vở, đồng phục, thiết bị học tập đến học sinh khó khăn.
+An educational resource management platform that connects donors, schools, volunteers, and administrators to collect, store, and distribute textbooks, uniforms, and learning devices to disadvantaged students.
 
-## Tính năng chính
-- Đăng ký và theo dõi quyên góp trực tuyến
-- Kiểm định, phân loại và truy vết vật phẩm bằng mã QR
-- Quản lý kho: nhập, xuất, vị trí, trạng thái
-- Quản lý yêu cầu hỗ trợ và phân bổ theo mức ưu tiên
-- Quản lý chiến dịch và tình nguyện viên
-- Dashboard báo cáo tác động xã hội
-- Phân quyền theo vai trò (RBAC)
+## Key Features
+- Online donation registration and status tracking
+- Item inspection, classification, and QR-based traceability
+- Inventory and warehouse management: stock-in, stock-out, locations, statuses
+- Support request management with priority-based allocation
+- Campaign and volunteer management
+- Social impact dashboards and reports
+- Role-based access control (RBAC)
 
-## Công nghệ
+## Tech Stack
 React · Tailwind CSS · NestJS · Prisma · PostgreSQL · JWT · Cloudinary · Chart.js · Docker
 
-## Nhóm phát triển
-C2SE.03, Trường Quốc tế, Đại học Duy Tân. Phát triển theo Scrum.
+## Team
+C2SE.03, International School, Duy Tan University. Developed using Scrum.
