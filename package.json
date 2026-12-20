@@ -1,0 +1,10 @@
+{
+  "name": "edushare-vietnam",
+  "private": true,
+  "description": "EduShare Vietnam monorepo: edushare-backend (NestJS) and edushare-frontend (React).",
+  "scripts": {
+    "dev:api": "npm run start:dev --prefix edushare-backend",
+    "dev:web": "npm run dev --prefix edushare-frontend",
+    "start": "powershell -NoProfile -ExecutionPolicy Bypass -File ./start-edushare.ps1"
+  }
+}
